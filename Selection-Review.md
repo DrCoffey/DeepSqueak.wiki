@@ -2,11 +2,11 @@
 
 **1\. Call Statistics**
 
-  - See [Export to Excel](#export-to-excel)
+  - See [Export to Excel](export-to-excel)
 
 **2\. Extracted Contour**
 
-  - Call [<span class="underline">contour</span>](#contour-detection),
+  - Call [<span class="underline">contour</span>](contour-detection),
     slope line.
 
 **3\. Spectral Gradient of spectrogram**
