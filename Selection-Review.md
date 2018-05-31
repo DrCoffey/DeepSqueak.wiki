@@ -18,7 +18,7 @@
   - Tonality vs time, overlaid on sound wave.
 
   - Yellow regions are above the [<span class="underline">tonality
-    threshold.</span>](#contour-detection)
+    threshold.</span>](contour-detection)
 
 **5\. Position in File**
 
