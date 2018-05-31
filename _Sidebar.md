@@ -1,4 +1,4 @@
-* [<span class="underline">Installation</span>](Top_of_Installation_htm)
+* [<span class="underline">Installation</span>](Installation)
 * [<span class="underline">Main Window</span>](main-window)
 * [<span class="underline">USV Detection</span>](usv-detection)
     * [<span class="underline">Selecting Audio
