@@ -71,8 +71,8 @@ Playback rate may be changed under "Tools \> Change Playback Rate".
 
 3.  All rejected calls will be removed from the call file.
 
-[Post Hoc Denoising / False Positive Removal](post-hoc-denoising)
+**[Post Hoc Denoising / False Positive Removal**](post-hoc-denoising)
 
-[Supervised Classification](supervised-classification)
+[**Supervised Classification**](supervised-classification)
 
-[Unsupervised Classification](unsupervised-clustering)
+[**Unsupervised Classification**](unsupervised-clustering)
