@@ -5,4 +5,3 @@ type "DeepSqeak" into the command line.
 
 DeepSqueak will add itself to the MATLAB path after running.
 
-Copyright © 2018 by Russell Marx & Kevin Coffey. All Rights Reserved.
