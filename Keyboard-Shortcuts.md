@@ -1,7 +1,7 @@
 
-|                                                                                       |                |
+
 | ------------------------------------------------------------------------------------- | -------------- |
-| Action:                                                                               | Key:           |
+| **Action:**                                                                           | **Key:**       |
 | Play Call (rate can be changed in Tools \> Change Playback Rate)                      | p              |
 | View Next Call                                                                        | right arrow, e |
 | View Previous Call                                                                    | left arrow, q  |
