@@ -2,7 +2,7 @@ You probably won't need to do this.
 
 To change the network architecture, edit "TrainSqueakDetector.m"
 
-To create an image database for training a faster-RCNN detector:
+**To create an image database for training a faster-RCNN detector:**
 
 1.  Select "Tools \> Network Training \> Create Training Data"
 
@@ -20,7 +20,7 @@ To create an image database for training a faster-RCNN detector:
           - If value is not equal to zero, only a single file can be
             processed at a time.
 
-To train a faster-RCNN detector:
+**To train a faster-RCNN detector:**
 
 1.  Select "Tools \> Network Training \> Train Network"
 
