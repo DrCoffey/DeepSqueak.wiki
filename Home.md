@@ -1,1 +1,1 @@
-[Cucumber](/cucumber)
+[Cucumber](wiki/cucumber)
