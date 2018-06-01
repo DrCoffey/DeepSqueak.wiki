@@ -2,7 +2,7 @@ Detection files are saved in a folder specified in "**File \> Select
 Detection Folder**".
 
 To convert detection files to other formats, or export call statistics,
-see [<span class="underline">Import & Export</span>](import-export)
+see [Import & Export](import-export)
 
 Detected calls are saved as a MATLAB structure with the following
 fields:
