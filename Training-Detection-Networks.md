@@ -20,6 +20,9 @@ To change the network architecture, edit "TrainSqueakDetector.m"
           - If value is not equal to zero, only a single file can be
             processed at a time.
 
+      - Number of augmented duplicates: the number of times to duplicate each image, with additional white noise and gain.
+          - Each image is multiplied by a random number between the minimum and maximum amplitude settings.
+
 **To train a faster-RCNN detector:**
 
 1.  Select "Tools \> Network Training \> Train Network"
