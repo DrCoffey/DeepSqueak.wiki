@@ -1,4 +1,4 @@
-![screen](https://user-images.githubusercontent.com/39605011/40806773-590414e0-64d7-11e8-8f7e-6e85a730d5b3.png)
+![screen](https://user-images.githubusercontent.com/39605011/47459756-d1823000-d791-11e8-89ed-8b116efc7ab0.PNG)
 
 **1\. Call Statistics**
 
