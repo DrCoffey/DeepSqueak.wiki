@@ -24,10 +24,10 @@ duration.
 
 6.  When asked whether to use an existing model, click "No".
 
-7.  Enter the number of call categories. Our work-flow involved
-    producing more clusters than desired, and training a
-    [<span class="underline">supervised neural
-    network</span>](supervised-classification) on the best clusters.
+7.  Enter the number of call categories or select elbow optimization.
+
+    - Elbow optimization: Enter the maximum number of cluster to test (Default = 100)
+    - Elbow optimization will cluster the data sequentially from 1-max cluster and calculate the within cluster error. at the end of this procedure it will look for the elbow of the error curve and decide on an optimal number of clusters for the users data set.
 
 8.  Once clustering finishes, you will be prompted to save the model.
     This is optional.
