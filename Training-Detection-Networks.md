@@ -1,5 +1,3 @@
-You probably won't need to do this.
-
 To change the network architecture, edit "TrainSqueakDetector.m"
 
 **To create an image database for training a faster-RCNN detector:**
