@@ -28,5 +28,5 @@ post hoc neural network. The network must be located in
 3.  When training is finished, the new network will be automatically
     saved as "DeepSqueak\\Denoising Networks\\CleaningNet.mat".
     
-      - Training will overwrite the older network. It is wise to create
-        a backup of the old network.********
+      **- Training will overwrite the older network. It is wise to create
+        a backup of the old network.**
