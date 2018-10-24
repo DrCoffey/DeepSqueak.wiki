@@ -21,6 +21,20 @@
   - We recommend leaving tonality threshold >0.3
   - The user may slide the threshold in real time during analysis 
 
-**5\. Position in File**
+**5\. Position in Audio File**
+
+**6\. Neural Network Selection Menu
+
+**7\. Audio File Selection Menu
+
+**8\. USV Detection Buttons
+
+**9\. Detection Files Menu
+
+**10\. Detection Review Tools
+
+**11\. Call Sorting Tools
+
+**12\. Colormaps
 
 Copyright © 2018 by Russell Marx & Kevin Coffey. All Rights Reserved.
