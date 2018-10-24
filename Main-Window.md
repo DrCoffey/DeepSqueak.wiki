@@ -9,16 +9,17 @@
   - Call [<span class="underline">contour</span>](contour-detection),
     slope line.
 
-**3\. Spectral Gradient of spectrogram**
+**3\. Spectral Gradient**
 
   - Looks neat.
 
 **4\. Tonality and Soundwave**
 
   - Tonality vs time, overlaid on sound wave.
-
   - Yellow regions are above the [<span class="underline">tonality
     threshold.</span>](contour-detection)
+  - We recommend leaving tonality threshold >0.3
+  - The user may slide the threshold in real time during analysis 
 
 **5\. Position in File**
 
