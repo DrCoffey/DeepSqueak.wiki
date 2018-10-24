@@ -1,8 +1,8 @@
 ##  Change Display Range & Playback Rate
 
-1.  Select "Tools \> Change Playback Rate
+1.  Select "Tools \> Change Playback Rate"
 
-2.  "Tools \> Change Display Range"
+2.  Select "Tools \> Change Display Range"
 
         - Low Frequency Limit in kHZ
         - High Frequency Limit in kHZ
