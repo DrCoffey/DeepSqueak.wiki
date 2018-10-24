@@ -80,7 +80,7 @@ network</span>](post-hoc-denoising) to remove false positives.
 
   - Power Threshold
     
-      - Detected items with an amplitude below this value are automatically removed
+      - Detected items with a power below this value are automatically removed
       - Default = 0; All detections will be saved to the detection file
 
   - Append Date to File Name
