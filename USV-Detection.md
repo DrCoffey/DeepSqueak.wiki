@@ -53,7 +53,7 @@ network</span>](post-hoc-denoising) to remove false positives.
         and the neural network
     
       - We found that a GPU with two gigabytes of memory performs well
-        with four second chunks for short rat and mouse calls, and
+        with three second chunks for short rat and mouse calls, and
         fifteen second chunks for long rat calls
     
       - If the GPU runs out of memory, a warning message will be
@@ -75,13 +75,13 @@ network</span>](post-hoc-denoising) to remove false positives.
 
   - Score Threshold
     
-      - Detected items with a score (likelihood of being a hit) below
-        this value are automatically removed
+      - Detected items with a score (likelihood of being a hit) below this value are automatically set to rejected.
+      - Default = 0; All detections will be saved to the detection file
 
   - Power Threshold
     
-      - Detected items with an amplitude below this value are
-        automatically removed
+      - Detected items with an amplitude below this value are automatically removed
+      - Default = 0; All detections will be saved to the detection file
 
   - Append Date to File Name
     
