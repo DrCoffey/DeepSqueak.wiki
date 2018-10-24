@@ -87,3 +87,7 @@ network</span>](post-hoc-denoising) to remove false positives.
     
       - If value is "1", the detection time will be appended to the end
         of the file nameof the file name
+
+  - Spectrogram Gain
+    
+      - If value is "1", no gain will be applied to the audio file. Values greater than 1 will boost the volume of the audio file. This is experimental, and only recommended for files that are very quiet.
