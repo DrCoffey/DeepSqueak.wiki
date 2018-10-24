@@ -2,7 +2,8 @@
 
 1.  Select "Tools \> Change Playback Rate
 
-2.  "Tools \> Change Display Range
+2.  "Tools \> Change Display Range"
+
         - Low Frequency Limit in kHZ
         - High Frequency Limit in kHZ
         - Fixed time display range in seconds (Set to 0 for auto scaling)
