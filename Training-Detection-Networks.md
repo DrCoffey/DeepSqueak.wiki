@@ -20,6 +20,7 @@ To change the network architecture, edit "TrainSqueakDetector.m"
 
       - Number of augmented duplicates: the number of times to duplicate each image, with additional white noise and gain.
           - Each image is multiplied by a random number between the minimum and maximum amplitude settings.
+          - This feature increases the size and variability of training sets to increase generalizability.
 
 **To train a faster-RCNN detector:**
 
