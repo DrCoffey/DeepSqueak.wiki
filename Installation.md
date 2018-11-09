@@ -12,7 +12,5 @@ DeepSqueak relies on recently introduced neural network architecture and will on
 
 -Parallel Computing Toolbox™
 
-To run DeepSqueak, navigate to the main DeepSqueak folder in MATLAB, and type "DeepSqeak" into the command line.
-
-DeepSqueak will add itself to the MATLAB path after running.
+To run DeepSqueak, navigate to the main DeepSqueak folder in MATLAB, and type "DeepSqeak" into the command line. DeepSqueak will add itself to the MATLAB path after running.
 
