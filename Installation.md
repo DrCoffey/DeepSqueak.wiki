@@ -3,7 +3,7 @@ DeepSqueak relies on recently introduced neural network architecture and will on
 **Required Matlab toolboxes:**
 
 - Computer Vision System Toolbox™
-- Curve Fitting Toolbox
+- Curve Fitting Toolbox™
 - Image Processing Toolbox™
 - Deep Learning Toolbox™ (formerly Neural Network Toolbox™)
 - Parallel Computing Toolbox™
