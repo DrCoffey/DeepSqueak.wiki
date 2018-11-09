@@ -1,6 +1,6 @@
 DeepSqueak relies on recently introduced neural network architecture and will only run on MATLAB 2017b or later.
 
-**Required Matlab toolboxes:
+**Required Matlab toolboxes:**
 
 -Computer Vision System Toolbox™
 -Curve Fitting Toolbox
