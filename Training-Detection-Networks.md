@@ -2,7 +2,7 @@ To change the network architecture, edit "TrainSqueakDetector.m"
 
 **To create an image database for training a faster-RCNN detector:**
 
-1.  Select "Tools \> Network Training \> Create Training Data"
+1.  Select "Tools \> Network Training \> Create Network Training Images"
 
 2.  In the dialog box, select all files to create images from.
 
@@ -16,7 +16,7 @@ To change the network architecture, edit "TrainSqueakDetector.m"
           - If value is not equal to zero, only a single file can be
             processed at a time.
 
-      - Number of augmented duplicates: the number of times to duplicate each image, with random modification.
+      - Number of augmented duplicates: the number of times to duplicate each image, with random amplitude and scaling modification.
           - This feature increases the size and variability of training sets to increase generalizability.
 
 **To train a faster-RCNN detector:**
