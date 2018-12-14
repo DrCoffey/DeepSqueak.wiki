@@ -17,7 +17,7 @@
       - Number of augmented duplicates: the number of times to duplicate each image, with random amplitude and scaling modification.
           - This feature increases the size and variability of training sets to increase generalizability.
 
-**To train a faster-RCNN detector:**
+**To train a faster-RCNN detector: (USE 2017b or 2018a! DOES NOT WORK IN 2018b)**
 
 1.  Select "Tools \> Network Training \> Train Network"
 
