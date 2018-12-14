@@ -1,5 +1,3 @@
-To change the network architecture, edit "TrainSqueakDetector.m"
-
 **To create an image database for training a faster-RCNN detector:**
 
 1.  Select "Tools \> Network Training \> Create Network Training Images"
@@ -30,3 +28,6 @@ To change the network architecture, edit "TrainSqueakDetector.m"
     point.
 
 4.  Training will take hours. When finished a save dialog will appear.
+
+For advanced users:
+To change the network architecture, edit "TrainSqueakDetector.m"
