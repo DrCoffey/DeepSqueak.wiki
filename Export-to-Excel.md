@@ -72,9 +72,9 @@
         contour, divided by the euclidean distance between the first and
         last points
 
-  - Max Power
+  - Mean Power (dB/Hz)
     
-      - Average power of the contour
+      - Average power spectral density of the contour
 
   - Tonality
     
