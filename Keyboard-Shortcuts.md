@@ -9,4 +9,4 @@
 |Accept Call                                                                          | a                |
 |Reject Call                                                                          | r                |
 |Redraw Box                                                                           | d                |
-|Classify Call (change categories in Tool \> Call Classification \> Add Custom Labels)| 1-9              |
+|Classify Call (change categories in Tool \> Call Classification \> Add Custom Labels)| 1-9,0,-,=        |
