@@ -1,4 +1,4 @@
-DeepSqueak 1.0 was designed and tested with MATLAB 2017b.
+DeepSqueak 1.0 was designed and tested with MATLAB 2018a and 2018b.
 
 To run DeepSqueak, navigate to the main DeepSqueak folder in MATLAB, and
 type "DeepSqueak" into the command line.
