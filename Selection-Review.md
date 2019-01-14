@@ -34,7 +34,7 @@ Accept or reject calls with "a" and "r", or the "Accept Call" and
 Define call categories with "Tools \> Call Classification \> Add Custom
 Labels".
 
-Use keys 1-9 to apply a category to a call.
+Use keys 1-9, 0, -, and = to apply a category to a call.
 
 **Play Calls**
 
