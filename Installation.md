@@ -1,4 +1,4 @@
-DeepSqueak relies on recently introduced neural network architecture and will only run on MATLAB 2017b or later.
+DeepSqueak relies on recently introduced neural network architecture and will only run on MATLAB 2018a or later.
 
 **Required Matlab toolboxes:**
 
