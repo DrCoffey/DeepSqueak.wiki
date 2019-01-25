@@ -27,11 +27,7 @@ network</span>](post-hoc-denoising) to remove false positives.
 
 **To process files in a batch, or to process a single file with multiple networks:**
 
-1.  Set High Precision | High Recall slider
-
-	- When slider is set to high precision, USV detection will be fast and accurate but may miss some quiet calls
-	- When slider is set to high recall, USV detection is slightly slower but will detect even extremely low signal, but is more susceptible to noise
-	- Default slider position is in the middle, which balances both approaches
+1.  Set High Precision | High Recall slider (described above)
 
 2.  Click "Multi Detect"
 
