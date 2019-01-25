@@ -12,7 +12,7 @@ network</span>](post-hoc-denoising) to remove false positives.
 1.  Set High Precision | High Recall slider
 
 	- When slider is set to high precision, USV detection will be fast and accurate but may miss some quiet calls
-	- When slider is set to high recall, USV detection is slightly slower but will detect even extremely low signal, but is more susceptible to noise
+	- When slider is set to high recall, USV detection is slightly slower, will detect even extremely low signal, and is more susceptible to noise
 	- Default slider position is in the middle, which balances both approaches
 
 2.  [Select the desired audio file in the "Audio Files" drop-down
