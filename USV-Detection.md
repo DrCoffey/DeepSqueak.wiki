@@ -9,28 +9,40 @@ network</span>](post-hoc-denoising) to remove false positives.
 
 **To process a single file:**
 
-1.  [Select the desired audio file in the "Audio Files" drop-down
+1.  Set High Precision | High Recall slider
+
+	- When slider is set to high precision, USV detection will be fast and accurate but may miss some quiet calls
+	- When slider is set to high recall, USV detection is slightly slower but will detect even extremely low signal, but is more susceptible to noise
+	- Default slider position is in the middle, which balances both approaches
+
+2.  [Select the desired audio file in the "Audio Files" drop-down
     menu](selecting-audio-files)
 
-2.  Select an appropriate neural network in the "Neural Networks"
+3.  Select an appropriate neural network in the "Neural Networks"
     drop-down menu
 
-3.  Click "Detect Calls"
+4.  Click "Detect Calls"
 
-4.  Enter detection settings as described below, and click "OK"
+5.  Enter detection settings as described below, and click "OK"
 
 **To process files in a batch, or to process a single file with multiple networks:**
 
-1.  Click "Multi Detect"
+1.  Set High Precision | High Recall slider
 
-2.  A list of the audio files in the current folder will appear. Select
+	- When slider is set to high precision, USV detection will be fast and accurate but may miss some quiet calls
+	- When slider is set to high recall, USV detection is slightly slower but will detect even extremely low signal, but is more susceptible to noise
+	- Default slider position is in the middle, which balances both approaches
+
+2.  Click "Multi Detect"
+
+3.  A list of the audio files in the current folder will appear. Select
     the desired audio files. Multiple files may be selected by holding
     the Ctrl key while clicking. Click "OK" to proceed.
 
-3.  After selecting the audio file(s), a box will appear, listing
+4.  After selecting the audio file(s), a box will appear, listing
     available neural networks. Select a maximum of two, and click "OK".
 
-4.  Enter detection settings as described below, and click "OK".
+5.  Enter detection settings as described below, and click "OK".
 
 **Detection Settings:**
 
