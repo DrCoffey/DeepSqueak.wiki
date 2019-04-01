@@ -28,3 +28,54 @@ Classification</span>](supervised-classification)
 * [<span class="underline">Other Tools</span>](other-tools)
 * [<span class="underline">Import & Export</span>](import-export)
     * [<span class="underline">Export to Excel</span>](export-to-excel)
+
+```
+                                   +-----------------+
+                            v-----<| Export to Raven |<--------<
+                            |      +-----------------+         |
+                            v                                  |
+              +-------------+---+                              |
+       >----->| Raven Table     |>---v                         |
+       |      +-----------------+    |                         |
+       |                             |                         |
+       |      +-----------------+    |                         |         +-----------------------------+   
+       >----->| MUPET Output    |>---v                         |         | Syntax Analysis             |   
+       |      +-----------------+    |   +--------------+      |         +-----------------------------+   
+       |                             >-->| Import Calls |>--v  |         | Transition probabilities    |   
+       |      +-----------------+    |   +--------------+   |  |   >-----| between call classification |<------<
+       >----->| Ultravox Output |>---^                      |  |   |     |                             |       |  
+       |      +-----------------+    |                      |  |   |     +-----------------------------+       |  
+       |                             |                      |  |   |                                           |  
+       |      +-----------------+    |                      |  |   |                                           |  
+       >----->| XBAT Output     |>---^                      |  |   |                                           |  
+       |      +-----------------+                           |  |   |                                           |  
+       |                                                    |  |   |                                           |  
+       |                                                    |  |   |                                           |  
+       ^                                                    v  ^   ^                                           ^   
++------+------+                              +--------------+--+---+--+                               +--------+--------+     
+| Audio Files |     +----------------+       | Detected Call Files    |                               |   Excel Table   |     
++-------------+     | "Detect Calls  |       +------------------------+      +-----------------+      +-----------------+     
+|   *.wmf     +>---------------------------->| *.m file containing    +>---->| Export to Excel |>---->| Call Statistics |
+|   *.wav     |     | "Multi Detect" |       | Audio and call box     |      +-----------------+      |                 |     
+|   *.flac    |     +----------------+       |                        |                               |                 |     
+|   *.UVD     |                              |                        |                               |                 |     
++-------------+                              +-+-+---------+-----+----+                               +-----------------+     
+                                               ^ v         ^     v
+                                               | |         |     |
+                                               | |         |     |
+                                               | |         |     |
+                                               ^ v         |  +--+-----------------+        +-------------+
+                            +------------------+-+-+       |  | Contour Extraction |>------>| t-SNE Plot  |
+                            | Call Refinement      |       |  +--+-----------------+        +-------------+
+                            +----------------------+       |     |
+                            | Manual Review        |       |     |
+                            | Post-hoc Denoising   |       ^     v
+                            | Threshold Adjustment |     +-+-----+-------------------+
+                            +----------------------+     | Call Classification       |
+                                                         +---------------------------+
+                                                         | K+means Clustering        |
+                                                         | Supervised Classification |
+                                                         |                           |
+                                                         +---------------------------+
+
+```
