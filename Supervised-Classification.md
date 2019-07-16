@@ -21,11 +21,11 @@ operates on the spectrogram, rather than the contour.
 3.  When training is finished, the new network will be automatically
     saved as "DeepSqueak\\Denoising Networks\\CleaningNet.mat".
     
-      - Training will overwrite the older network. It is wise to create
-        a backup of the old network.
 
 <!-- end list -->
 
 4.  Specify the spectrogram frequency range, and click "OK".
 
-5.  Save the network when training finishes.
+5.  The network will begin training. A confusion matrix will appear when training finishes, and you will be prompted to save the network.
+
+6.  For MATLAB savvy individuals, you can adjust the network parameters in "DeepSqueak/Functions/Network_Training/TrainSupervisedClassifier_Callback.m"
