@@ -1,4 +1,4 @@
-![](=https://i.imgur.com/6KMLQiD.png)
+![](https://imgur.com/6KMLQiD)
 
 **1\. Call Statistics**
 
