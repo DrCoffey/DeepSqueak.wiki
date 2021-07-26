@@ -18,7 +18,7 @@ classify calls and remove non-calls.**
 "q" and "e" keys, and/or the "Previous Call" and "Next Call" buttons
 
   - Click anywhere in the Page spectrogram to jump to a position in the
-page.
+page
 
   - Click anywhere in the audio file timeline to jump to a position in the audio file
 
