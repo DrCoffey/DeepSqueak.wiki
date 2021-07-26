@@ -18,8 +18,7 @@ operates on the spectrogram, rather than the contour.
 
 <!-- end list -->
 
-3.  When training is finished, the new network will be automatically
-    saved as "DeepSqueak\\Denoising Networks\\CleaningNet.mat".
+3.  When training is finished, a dialog will appear to save the classification network
     
 
 <!-- end list -->
