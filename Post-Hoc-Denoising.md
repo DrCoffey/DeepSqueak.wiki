@@ -13,9 +13,9 @@ False positives may be automatically identified and rejected using a post-hoc ne
 
 1.  Select "Tools \> Network Training \> Train Post Hoc Denoiser"
 
-2.  In the list box, select the detection files to to use for training.
+2.  In the list box, select the detection files to to use for training
     
-      - Calls labeled as "Noise" are used as negative training sample.
+      - Calls labeled as "Noise" are used as negative training sample
 
           - Tip: Use the custom label option to hand label noise. Make sure your "true" calls are well represented in the training set
     
