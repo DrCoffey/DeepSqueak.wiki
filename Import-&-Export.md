@@ -12,4 +12,4 @@ Ultravox, X-Bat, Sonic Visualizer, and MUPET. It is useful for comparing analysi
 creating ground truth tables.
 
   - Warning: Raven headers are constantly changing, the Raven file must have the following headers
-  - Begin Time (s)	End Time (s)	Low Freq (Hz)	High Freq (Hz)	Delta Time (s)
+  - Begin Time (s)  |  End Time (s)  |  Low Freq (Hz)  |  High Freq (Hz)  |  Delta Time (s)
