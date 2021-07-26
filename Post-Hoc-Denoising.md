@@ -1,5 +1,4 @@
-Although the call detection network will reject many non-vocal noise
-events, we have tuned to value sensitivity over precision.
+Detection in DeepSqueak v3 produces generally produces far fewer false positives than v2, so a default post-hoc denoising network has not been included. A new post-hoc denoising network may be trained for recordings with particularly bad noise issue. 
 
 False positives may be automatically identified and rejected using a
 post hoc neural network. The network must be located in
