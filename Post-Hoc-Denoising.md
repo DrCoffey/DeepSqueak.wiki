@@ -17,7 +17,8 @@ False positives may be automatically identified and rejected using a post-hoc ne
     
       - Calls labeled as "Noise" are used as negative training sample
 
-          - Tip: Use the custom label option to hand label noise. Make sure your "true" calls are well represented in the training set
+          - Tip: Use the "add custom labels" tool to hand label noise, more variety is better 
+          - Tip: Make sure all types of "true" calls are well represented in the training set
     
       - Accepted calls not labeled as "Noise" are used as positive
         training samples.
