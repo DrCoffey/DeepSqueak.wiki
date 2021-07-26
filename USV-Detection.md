@@ -3,19 +3,9 @@ folder</span>](selecting-audio-files), neural network folder, and
 [<span class="underline">output folder</span>](output) must be
 selected.**
 
-After detecting calls, we recommend using a
-[<span class="underline">post hoc denoising
-network</span>](post-hoc-denoising) to remove false positives.
-
 **To process a single file:**
 
-1.  Set High Precision | High Recall slider
-
-	- When slider is set to high precision, USV detection will be fast and accurate but may miss some quiet calls
-	- When slider is set to high recall, USV detection is slightly slower, will detect even extremely low signal, and is more susceptible to noise
-	- Default slider position is in the middle, which balances both approaches
-
-2.  [Select the desired audio file in the "Audio Files" drop-down
+1.  [Select the desired audio file in the "Audio Files" drop-down
     menu](selecting-audio-files)
 
 3.  Select an appropriate neural network in the "Neural Networks"
@@ -27,9 +17,7 @@ network</span>](post-hoc-denoising) to remove false positives.
 
 **To process files in a batch, or to process a single file with multiple networks:**
 
-1.  Set High Precision | High Recall slider (described above)
-
-2.  Click "Multi Detect"
+1.  Click "Multi Detect"
 
 3.  A list of the audio files in the current folder will appear. Select
     the desired audio files. Multiple files may be selected by holding
@@ -51,27 +39,6 @@ network</span>](post-hoc-denoising) to remove false positives.
       - If analysis length is greater than the file duration, a warning
         will be displayed in the command line, and the entire file will
         be processed
-
-  - Analysis Chunk Length
-    
-      - Length of the audio sections to process at a time, in seconds
-    
-      - Files are processed in short chunks. The maximum length of each
-        chunk is dependent on available GPU memory, frequency cutoffs,
-        and the neural network
-    
-      - We found that a GPU with two gigabytes of memory performs well
-        with three second chunks for short rat and mouse calls, and
-        fifteen second chunks for long rat calls
-    
-      - If the GPU runs out of memory, a warning message will be
-        displayed in the command line
-
-  - Overlap
-    
-      - Amount of overlap between audio chunks, in seconds
-    
-      - Value should be about the length of a call
 
   - Frequency Cut Off High
     
