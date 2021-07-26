@@ -12,19 +12,13 @@ operates on the spectrogram, rather than the contour.
 
 1.  Select "Tools \> Network Training \> Train Supervised Classifier"
 
-2.  Select the detection files to to use for training.
+2.  Select the detection files to to use for training (These must contain labels for classification)
     
-      - Rejected calls and "Noise" labeled calls will be ignored.
+      - Rejected calls and "Noise" labeled calls will be ignored
 
-<!-- end list -->
+3.  The network will begin training and can be stopped any time
 
-3.  When training is finished, a dialog will appear to save the classification network
-    
+4.  A confusion matrix will appear when training finishes and you will be prompted to save the network
 
-<!-- end list -->
+5.  For MATLAB savvy individuals, you can adjust the network parameters in "DeepSqueak/Functions/Network_Training/TrainSupervisedClassifier_Callback.m"
 
-4.  Specify the spectrogram frequency range, and click "OK".
-
-5.  The network will begin training. A confusion matrix will appear when training finishes, and you will be prompted to save the network.
-
-6.  For MATLAB savvy individuals, you can adjust the network parameters in "DeepSqueak/Functions/Network_Training/TrainSupervisedClassifier_Callback.m"
