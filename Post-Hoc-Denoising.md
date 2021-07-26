@@ -1,7 +1,6 @@
-Detection in DeepSqueak v3 generally produces fewer false positives than v2, so a default post-hoc denoising network has not been included. A new post-hoc denoising network may be trained for recordings with particularly bad noise issue. 
+Detection in DeepSqueak v3 generally produces fewer false positives than v2, so a default post-hoc denoising network has not been included. A new post-hoc denoising network may be trained for recordings with particularly bad noise issues.
 
-False positives may be automatically identified and rejected using a
-post hoc neural network.
+False positives may be automatically identified and rejected using a post-hoc neural network.
 
 **To use the post hoc denoiser:**
 
@@ -17,6 +16,8 @@ post hoc neural network.
 2.  In the list box, select the detection files to to use for training.
     
       - Calls labeled as "Noise" are used as negative training sample.
+
+          - Tip: Use the custom label option to hand label noise. Make sure your "true" calls are well represented in the training set
     
       - Accepted calls not labeled as "Noise" are used as positive
         training samples.
