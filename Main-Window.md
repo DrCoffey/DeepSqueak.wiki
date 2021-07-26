@@ -1,31 +1,46 @@
 ![Main Window](https://i.imgur.com/6KMLQiD.png)
 
-**1\. Call Statistics**
+**1\. Main Menus**
+
+  - File: Working Folder Selection, Session Save, & Import/Export 
+
+**2\. Call Statistics**
 
   - See [Export to Excel](export-to-excel)
 
-**2\. Extracted Contour**
+**3\. Waveform and Extracted Contour**
 
   - Call [<span class="underline">contour</span>](contour-detection),
     slope line.
+  - Contour extraction is now handled automatically
+  - Contour extraction thresholds are still editable in Tools menu 
 
-**3\. Spectral Gradient**
+**4\. Working Folder Dropdowns**
 
-  - Looks neat.
+  - Selected items will used when detect and load buttons are called
 
-**4\. Tonality and Soundwave**
+**5\. Detect, Load, and Record Buttons**
 
-  - Tonality vs time, overlaid on sound wave.
-  - Yellow regions are above the [<span class="underline">tonality
-    threshold.</span>](contour-detection)
-  - We recommend leaving tonality threshold >0.3
-  - The user may slide the threshold in real time during analysis 
+  - [Detect Calls] will load selected neural network and audio file
+  - [Load Calls] will load selected detected call file
+  - [Load Audio] will load selected audio file without any detections
 
-**5\. Position in Audio File**
+**6\. Detection Review Buttons**
 
-**6\. Neural Network Selection Menu**
+  - Keyboard shortcuts in parentheses
+  - Additional Shortcuts:
+    -Drag box corners to adjust 
+    -Right click to delete box
+    -Double click for custom labels
+    -Custom label keyboard shortcuts can be defined in "Tools "
 
-**7\. Audio File Selection Menu**
+**7\. Navigation Buttons**
+
+  - [>] Move one call
+  - [>>] Move one focus window
+  - [>>>] Move one page window
+ 
+**8\. Quick Access Settings**
 
 **8\. USV Detection Buttons**
 
