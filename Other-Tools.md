@@ -8,6 +8,14 @@
         - High Frequency Limit in kHZ
         - Fixed time display range in seconds (Set to 0 for auto scaling)
 
+##  Set Static Box Height
+
+1.  Select "Tools \> Automatic Review \> Set Static Box Height"
+
+        - Low Frequency Limit in kHZ
+        - High Frequency Limit in kHZ
+        - Can be useful for capturing missed parts of calls and improving contour extraction
+
 ##  Merge Detection Files
 
 Sometimes, such as when creating ground truth tables, or using multiple
