@@ -15,7 +15,7 @@ classify calls and remove non-calls.**
 **Navigation**
 
   - To view the next call in the file, use the left and right arrow keys,
-"q" and "e" keys, and/or the "Previous Call" and "Next Call" buttons.
+"q" and "e" keys, and/or the "Previous Call" and "Next Call" buttons
 
   - Click anywhere in the Page spectrogram to jump to a position in the
 page.
@@ -39,36 +39,34 @@ mouse.
   - Define call categories with "Tools \> Call Classification \> Add Custom
 Labels".
 
-  - Use key press to apply a category to a call.
+  - Use key press to apply a category to a call
 
   - Double click call to add custom labels
 
 **Play Calls**
 
   - Play the current call through the default sound device by pressing "p",
-or the "Play Call" button.
+or the "Play Call" button
 
-  - Playback rate may be changed under "Tools \> Change Playback Rate".
+  - Playback rate may be changed under "Tools \> Change Playback Rate"
 
 ##  _Automatic Selection Review_
 
-**Change Score Threshold:**
+**Batch Reject By Threshold:**
 
-1.  Load a call file.
+1.  Select "Tools \> Automatic Review \> Batch Reject By Threshold"
 
-2.  Select "Tools \> Automatic Review \> Change Score Threshold"
+2.  Select Accept or Reject
 
-3.  Enter a score threshold, and click "OK". All calls below this
-    threshold will be rejected.
+3. Select statistic to use for filtering
 
-**Change Power Threshold:**
+4. Select filtering operator (< or = or >)
 
-1.  Load a call file.
+5. Select filtering threshold
 
-2.  Select "Tools \> Automatic Review \> Change Score Threshold"
+6. Select files to process and run
 
-3.  Enter a score threshold, and click "OK". All calls below this
-    threshold will be rejected.
+    - Tip: Multiple thresholds and rules can be combined to improve filtering
 
 **Remove Rejected Calls**
 
