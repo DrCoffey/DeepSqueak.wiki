@@ -6,18 +6,20 @@
 
 3.  Enter spectrogram settings.
     
-      - FTT windows length, overlap, and NFFT are specified in seconds.
-    
-      - Bout length: calls within this distance are placed into a single
-        image.
+  - FTT windows length, overlap, and NFFT are specified in seconds.
         
-          - If value is not equal to zero, only a single file can be
-            processed at a time.
+    - Tip: Set Focus Window to the image length you want to create and use the auto spectrogram settings in the display settings button to determine the best settings.
 
-      - Number of augmented duplicates: the number of times to duplicate each image, with random amplitude and scaling modification.
-          - This feature increases the size and variability of training sets to increase generalizability.
+4. Enter image length.
 
-**To train a faster-RCNN detector: (USE 2018a! DOES NOT WORK IN 2018b)**
+  - Images should fit a couple calls comfortably. 1/2 second good for short USVs
+
+5. Select number of augmented duplicates.
+
+  - The number of times to duplicate each image, with random amplitude and scaling modification.
+  - This feature increases the size and variability of training sets to increase generalizability.
+
+**To train a Yolo V2 detector: (Use 2020a or later)**
 
 1.  Select "Tools \> Network Training \> Train Network"
 
