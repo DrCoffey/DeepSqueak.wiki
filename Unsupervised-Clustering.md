@@ -3,28 +3,27 @@ relevant dimensions of the [<span class="underline">extracted
 contour</span>](contour-detection), to place calls into a predefined
 number of clusters.
 
-Each call is segmented into six partitions. The *k*-means algorithm
-operates on the slope and frequency of each partition, as well as the
-sinuosity of the first and second half of the call, and the call
+Each call is segmented into 12 partitions. The *k*-means algorithm
+operates on the slope and frequency of each partition, as well as the call
 duration.
 
 **To perform unsupervised clustering using *k*-means:**
 
 1.  Click "Tools \> Call Classification \> Unsupervised Clustering"
 
-2.  Select the detection files to cluster OR select the saved contours.
+2.  Select the detection files to cluster OR select the saved contours
 
 3.  After the detection files are processed, you may save the extracted
-    contours for faster loading.
+    contours for faster loading
 
-4.  Choose the clustering method. ARTwarp is still experimental, so
-    *k*-means is currently recommended.
+4.  Choose the clustering method. ARTwarp & Variational Auto Encoders are still experimental, so
+    *k*-means is currently recommended
 
-5.  Enter the weights (relative importance) of each dimension.
+5.  Enter the weights (relative importance) of each dimension
 
-6.  When asked whether to use an existing model, click "No".
+6.  Decide whether to use an existing model (Default is "No")
 
-7.  Enter the number of call categories or select elbow optimization.
+7.  Enter the number of call categories or select elbow optimization
 
     - Elbow optimization: Enter the maximum number of cluster to test (Default = 100)
     - Elbow optimization will cluster the data sequentially from 1-max cluster and calculate the within cluster error. At the end of this procedure it will look for the elbow of the error curve and decide on an optimal number of clusters for the users data set.
