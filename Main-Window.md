@@ -1,4 +1,4 @@
-![screen](https://user-images.githubusercontent.com/39605011/47459756-d1823000-d791-11e8-89ed-8b116efc7ab0.PNG)
+[Imgur](https://i.imgur.com/6KMLQiD.png)
 
 **1\. Call Statistics**
 
