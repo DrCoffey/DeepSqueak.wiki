@@ -1,4 +1,4 @@
-![](https://imgur.com/6KMLQiD)
+![Main Window](https://i.imgur.com/6KMLQiD.png)
 
 **1\. Call Statistics**
 
