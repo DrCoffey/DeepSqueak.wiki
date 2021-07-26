@@ -1,8 +1,7 @@
 Detection in DeepSqueak v3 produces generally produces far fewer false positives than v2, so a default post-hoc denoising network has not been included. A new post-hoc denoising network may be trained for recordings with particularly bad noise issue. 
 
 False positives may be automatically identified and rejected using a
-post hoc neural network. The network must be located in
-"DeepSqueak\\Denoising Networks\\CleaningNet.mat".
+post hoc neural network.
 
 **To use the post hoc denoiser:**
 
@@ -24,8 +23,4 @@ post hoc neural network. The network must be located in
 
 <!-- end list -->
 
-3.  When training is finished, the new network will be automatically
-    saved as "DeepSqueak\\Denoising Networks\\CleaningNet.mat".
-    
-      **- Training will overwrite the older network. It is wise to create
-        a backup of the old network.**
+3.  When training is finished, a save dialog box will appear to save the denoising network
