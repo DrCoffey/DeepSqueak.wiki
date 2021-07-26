@@ -1,4 +1,4 @@
-Detection in DeepSqueak v3 generally produces far fewer false positives than v2, so a default post-hoc denoising network has not been included. A new post-hoc denoising network may be trained for recordings with particularly bad noise issue. 
+Detection in DeepSqueak v3 generally produces fewer false positives than v2, so a default post-hoc denoising network has not been included. A new post-hoc denoising network may be trained for recordings with particularly bad noise issue. 
 
 False positives may be automatically identified and rejected using a
 post hoc neural network.
