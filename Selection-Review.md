@@ -14,34 +14,41 @@ classify calls and remove non-calls.**
 
 **Navigation**
 
-To view the next call in the file, use the left and right arrow keys,
+  - To view the next call in the file, use the left and right arrow keys,
 "q" and "e" keys, and/or the "Previous Call" and "Next Call" buttons.
 
-Drag the scroll bar above the spectrogram to jump to a position in the
-file. After clicking on the scroll bar, the arrow keys will also move
-the slider (to prevent this, click somewhere else on the main window).
+  - Click anywhere in the Page spectrogram to jump to a position in the
+page.
 
-**Redraw Boxes**
+  - Click anywhere in the audio file timeline to jump to a position in the audio file
 
-To redraw the box, press "d" or click the "Redraw" button, and drag the
-mouse to create a box over the desired region.
+**Refine Boxes**
+
+  - To refine a box, click any box corner and drag the
+mouse.
+
+  - To delete a box, right-click a call
+
+  - To add a box, type "d" or use the draw button
 
 **Call Classification**
 
-Accept or reject calls with "a" and "r", or the "Accept Call" and
+  - Accept or reject calls with "a" and "r", or the "Accept Call" and
 "Reject Call" buttons.
 
-Define call categories with "Tools \> Call Classification \> Add Custom
+  - Define call categories with "Tools \> Call Classification \> Add Custom
 Labels".
 
-Use keys 1-9, 0, -, and = to apply a category to a call.
+  - Use key press to apply a category to a call.
+
+  - Double click call to add custom labels
 
 **Play Calls**
 
-Play the current call through the default sound device by pressing "p",
+  - Play the current call through the default sound device by pressing "p",
 or the "Play Call" button.
 
-Playback rate may be changed under "Tools \> Change Playback Rate".
+  - Playback rate may be changed under "Tools \> Change Playback Rate".
 
 ##  _Automatic Selection Review_
 
