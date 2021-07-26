@@ -21,18 +21,18 @@
 
 **5\. Detect, Load, and Record Buttons**
 
-  - [Detect Calls] will load selected neural network and audio file
-  - [Load Calls] will load selected detected call file
-  - [Load Audio] will load selected audio file without any detections
+  - [Detect Calls] Load selected neural network and audio file
+  - [Load Calls] Load selected detected call file
+  - [Load Audio] Load selected audio file without any detections
 
 **6\. Detection Review Buttons**
 
   - Keyboard shortcuts in parentheses
-  - Additional Shortcuts:
-    -Drag box corners to adjust 
-    -Right click to delete box
-    -Double click for custom labels
-    -Custom label keyboard shortcuts can be defined in "Tools "
+  - Additional Shortcuts
+*     -Drag box corners to adjust 
+*     -Right click to delete box
+*     -Double click for custom labels
+*     -Custom label keyboard shortcuts can be defined in "Tools "
 
 **7\. Navigation Buttons**
 
