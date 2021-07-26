@@ -12,7 +12,7 @@ Detection files contain the following variables:
 
 **audiodata**
 
-  -Contains the path of the audiofile and the audio file info
+  - Contains the path of the audio file and the audio file info
 
 **Calls**
 
@@ -40,3 +40,9 @@ Detection files contain the following variables:
       - Status of call
     
       - 1 is accepted, 0 is rejected
+
+**detection_metadata**
+
+  - Detection settings
+  - Detection time
+  - Network used for detection
