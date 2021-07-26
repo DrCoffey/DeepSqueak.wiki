@@ -4,12 +4,17 @@ Detection Folder**".
 To convert detection files to other formats, or export call statistics,
 see [Import & Export](import-&-export)
 
-Detected calls are saved as a MATLAB structure with the following
-fields:
+Detection files contain the following variables:
 
-  - Rate:
-    
-      - Audio sample rate
+  - audiodata
+  - Calls
+  - detection_metadata
+
+**audiodata**
+
+  -Contains the path of the audiofile and the audio file info
+
+**Calls**
 
   - Box
     
@@ -18,26 +23,9 @@ fields:
       - 1x4 matrix, \[Begin Time (s), Minimum Frequency (kHz), Duration
         (s), Frequency Range (kHz)\]
 
-  - RelBox
-    
-      - Position of the call in the Audio field
-    
-      - 1x4 matrix, \[Begin Time (s), Minimum Frequency (kHz), Duration
-        (s), Frequency Range (kHz)\]
-
   - Score
     
       - Neural network score
-
-  - Audio
-    
-      - Audio containing the call
-
-  - Accept
-    
-      - Status of call
-    
-      - 1 is accepted, 0 is rejected
 
   - Type
     
@@ -46,3 +34,9 @@ fields:
   - Power
     
       - Amplitude of call
+
+  - Accept
+    
+      - Status of call
+    
+      - 1 is accepted, 0 is rejected
