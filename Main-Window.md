@@ -28,11 +28,10 @@
 **6\. Detection Review Buttons**
 
   - Keyboard shortcuts in parentheses
-  - Additional Shortcuts
-*     -Drag box corners to adjust 
-*     -Right click to delete box
-*     -Double click for custom labels
-*     -Custom label keyboard shortcuts can be defined in "Tools "
+  -Drag box corners to adjust 
+  -Right click to delete box
+  -Double click for custom labels
+  -Custom label keyboard shortcuts can be defined in "Tools "
 
 **7\. Navigation Buttons**
 
@@ -42,14 +41,25 @@
  
 **8\. Quick Access Settings**
 
-**8\. USV Detection Buttons**
+  - [Focus] Change focus window (11) scale
+  - [Page] Change page window (10) scale
+  - [Scale] Change spectrogram display settings
+  - [Colormap] Change colormap, invert colormap, adjust brightness/contrast
 
-**9\. Detection Files Menu**
+**9\. Complete Audio File Timeline**
 
-**10\. Detection Review Tools**
+  - Green curve represents detected call density
+  - Click anywhere to jump locations in the file
 
-**11\. Call Sorting Tools**
+**10\. Page Window**
 
-**12\. Colormaps**
+  - View a large chuck of the audio file for better context
+  - Click anywhere to move focus window (11)
 
-Copyright © 2018 by Russell Marx & Kevin Coffey. All Rights Reserved.
+**11\. Focus Window**
+
+  - Adjust call boxes
+  - Delete call boxes
+  - Reject call boxes
+  - Add new call boxes
+
