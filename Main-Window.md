@@ -28,10 +28,10 @@
 **6\. Detection Review Buttons**
 
   - Keyboard shortcuts in parentheses
-  -Drag box corners to adjust 
-  -Right click to delete box
-  -Double click for custom labels
-  -Custom label keyboard shortcuts can be defined in "Tools "
+  - Drag box corners to adjust 
+  - Right click to delete box
+  - Double click for custom labels
+  - Custom label keyboard shortcuts can be defined in "Tools "
 
 **7\. Navigation Buttons**
 
