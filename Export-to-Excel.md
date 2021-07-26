@@ -85,3 +85,7 @@
     
       - One minus spectral flatness, or tonality coefficient, or Wiener
         entropy
+
+- Peak Freq (kHz)
+    
+      - Frequency at highest power
