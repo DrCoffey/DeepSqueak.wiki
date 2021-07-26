@@ -6,9 +6,9 @@
 
 3.  Enter spectrogram settings.
     
-    - FTT windows length, overlap, and NFFT are specified in seconds.
+    - FTT windows length and NFFT are specified in seconds.
         
-      - Tip: Set Focus Window to the image length you want to create and use the auto spectrogram settings in the display settings button to determine the best settings.
+      - Tip: Set [Focus] window to the image length you want to create and use the auto spectrogram settings in the [Display Settings] button to determine the best settings.
 
 4. Enter image length.
 
