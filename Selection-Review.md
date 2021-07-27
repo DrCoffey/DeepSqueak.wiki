@@ -1,6 +1,8 @@
 **After Calls have been detected, the user may manually or automatically
 classify calls and remove non-calls.**
 
+##  _Always Save Your Session After Selection Review!_
+
 ##  _Manual Selection Review_
 
 **Loading Call Files**
