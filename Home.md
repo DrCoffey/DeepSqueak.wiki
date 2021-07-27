@@ -1,4 +1,4 @@
-DeepSqueak 2.0 was designed and tested with MATLAB 2018a and 2018b.
+DeepSqueak v3.0 was designed and tested with MATLAB 2020a.
 
 To run DeepSqueak, navigate to the main DeepSqueak folder in MATLAB, and
 type "DeepSqueak" into the command line.
